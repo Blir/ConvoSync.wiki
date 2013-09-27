@@ -1,6 +1,6 @@
 This section should be completed first. It is recommended to start the server using a shell or batch script. The following is a sample command to start the ConvoSync server:
 
-```
+```shell
 java -jar "ConvoSyncBundle.jar" Port:25000 Name:Blir PluginPassword:asdf server
 ```
 
@@ -14,7 +14,7 @@ Required parameters will be prompted for if not specified on the command line, o
 
 After the ConvoSync server has been run a first time, it can be optionally configured more by editing the “CS-Server.properties” file found in the same directory as the server jar. The following is a sample server properties configuration:
 
-```
+```shell
 use-prefixes=true
 chat-color=3
 port: 25000
