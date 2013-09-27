@@ -2,4 +2,4 @@
 
 ConvoSync is comprised of three parts: the **ConvoSync plugin**, **ConvoSync client**, and **ConvoSync server**. The ConvoSync plugin connects to the ConvoSync server and allows the Minecraft server which the plugin is on to communicate with all other Minecraft servers that are connected to that ConvoSync server. The ConvoSync client is a secondary way to communicate with the ConvoSync server without logging into a Minecraft server.
 
-![Diagram of ConvoSync](http://minepop.servegame.com/wiki_image/ConvoSync.svg)
+![Diagram of ConvoSync](http://dev.bukkit.org/media/images/63/266/ConvoSync.png)
