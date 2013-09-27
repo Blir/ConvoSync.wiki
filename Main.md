@@ -1,11 +1,11 @@
 # Quick Links
-* Overview of ConvoSync
-* Quick Start Guide
-* Setting Up the ConvoSync Server
-* Setting Up the ConvoSync Plugin
-* Running the ConvoSync Client
-* ConvoSync Plugin Commands
-* ConvoSync Server Commands
-* Appendix I – Batch and Shell Scripts
-* Appendix II - Opening the Client without Scripts
-* Appendix III – Quick Links
+* [Overview of ConvoSync](https://github.com/Blir/ConvoSync/wiki/Overview-of-ConvoSync)
+* [Quick Start Guide](https://github.com/Blir/ConvoSync/wiki/Quick-Start-Guide)
+* [Setting Up the ConvoSync Server](https://github.com/Blir/ConvoSync/wiki/Setting-Up-the-ConvoSync-Server)
+* [Setting Up the ConvoSync Plugin](https://github.com/Blir/ConvoSync/wiki/Setting-Up-the-ConvoSync-Plugin)
+* [Running the ConvoSync Client](https://github.com/Blir/ConvoSync/wiki/Running-the-ConvoSync-Client)
+* [ConvoSync Plugin Commands](https://github.com/Blir/ConvoSync/wiki/ConvoSync-Plugin-Commands)
+* [ConvoSync Server Commands]()
+* [Appendix I – Batch and Shell Scripts]()
+* [Appendix II - Opening the Client without Scripts]()
+* [Appendix III – Quick Links]()
