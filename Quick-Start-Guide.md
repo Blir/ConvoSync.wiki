@@ -20,7 +20,7 @@ If you still have trouble, check out this section: Setting Up the ConvoSync Plug
 
 # Try Out the ConvoSync Client
 1. Log into the Minecraft server through your normal Minecraft client
-2. Make sure you are opped and or have the correct permission nodes and type “/csregister” to get a temporary password
+2. Make sure you are opped and or have the correct permission nodes and type `/csregister` to get a temporary password
 3. Try double-clicking ConvoSyncBundle.jar
 4. For the `IP & Port`, enter `127.0.0.1:25000`
 5. For `MC User Name`, enter the Minecraft user you typed `csregister` with
