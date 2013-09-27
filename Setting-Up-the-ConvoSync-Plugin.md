@@ -44,6 +44,5 @@ server-name=Blir's Server
 
 Except with the name of your server in place of “Blir's Server”, of course.
 
-## Note
-
-Make sure to always use a plugin and server of the same version. Different versions may not be compatible.
+### Note
+* Make sure to always use a plugin and server of the same version. Different versions may not be compatible.
