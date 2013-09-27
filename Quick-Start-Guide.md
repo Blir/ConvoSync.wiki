@@ -2,9 +2,9 @@
 1. Open up the command prompt or terminal and navigate to the same directory as ConvoSyncBundle.jar
 2. Enter the following and press enter
 
-```
+    ```
 java -jar "ConvoSyncBundle.jar" Port:25000 PluginPassword:asdf server
-```
+    ```
 
 If you still have trouble, check out this section: Setting Up the ConvoSync Server
 
