@@ -6,7 +6,7 @@
 java -jar "ConvoSyncBundle.jar" Port:25000 PluginPassword:asdf server
     ```
 
-If you still have trouble, check out this section: Setting Up the ConvoSync Server
+If you still have trouble, check out this section: [Setting Up the ConvoSync Server](https://github.com/Blir/ConvoSync/wiki/Setting-Up-the-ConvoSync-Server)
 
 # Install the ConvoSync Plugin
 1. Place ConvoSyncBundle.jar in your plugins folder and restart the Minecraft server
@@ -16,7 +16,7 @@ If you still have trouble, check out this section: Setting Up the ConvoSync Serv
     * Change the password from `X` to `asdf`
     * Save the file and start up the Minecraft server again
 Repeat steps 1-3 for each server you wish to connect together
-If you still have trouble, check out this section: Setting Up the ConvoSync Plugin
+If you still have trouble, check out this section: [Setting Up the ConvoSync Plugin](https://github.com/Blir/ConvoSync/wiki/Setting-Up-the-ConvoSync-Plugin)
 
 # Try Out the ConvoSync Client
 1. Log into the Minecraft server through your normal Minecraft client
@@ -28,5 +28,5 @@ If you still have trouble, check out this section: Setting Up the ConvoSync Plug
 7. Make sure you are logged out of Minecraft and press `Login`
 
 If you still have trouble, check out these sections:
-* Running the ConvoSync Client
-* Appendix II - Opening the Client without Scripts
+* [Running the ConvoSync Client](https://github.com/Blir/ConvoSync/wiki/Running-the-ConvoSync-Client)
+* [Appendix II - Opening the Client without Scripts](https://github.com/Blir/ConvoSync/wiki/Appendix-II---Opening-the-Client-without-Scripts)
