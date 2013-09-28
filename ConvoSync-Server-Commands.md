@@ -93,3 +93,5 @@
 ### Note
 * The /setcolor command accepts a single character, so do not include the section (§) symbol. Just include the part that comes afterward. Use this page for reference on what character you need to send: http://www.minecraftwiki.net/wiki/Formatting_codes
 * To use the /kick command, first use /list to identify the appropriate port, then kick that port with /kick.
+
+<table width="100%"><tr><td>Previous: [[ConvoSync Plugin Commands]], Next: [[Appendix I – Batch and Shell Scripts]]</td></tr></table>
