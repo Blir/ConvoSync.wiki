@@ -29,5 +29,3 @@ where
 * **plugin-password** is the password the ConvoSync server requires for the ConvoSync plugin to connect.
 
 <table width="100%"><tr><td>Previous: [[Quick Start Guide]], Next: [[Setting Up the ConvoSync Plugin]]</td></tr></table>
-
-<table width="100%"><tr><td>Previous: [[Setting Up the ConvoSync Server]], Next: [[Running the ConvoSync Client]]</td></tr></table>
