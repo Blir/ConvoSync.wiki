@@ -28,4 +28,4 @@ where
 * **port** is the port which the ConvoSync server listens on.
 * **plugin-password** is the password the ConvoSync server requires for the ConvoSync plugin to connect.
 
-<table width="100%"><tr><td>Previous: [[Setting Up the ConvoSync Plugin]], Next: [[ConvoSync Plugin Commands]]</td></tr></table>
+<table width="100%"><tr><td>Previous: [[Quick Start Guide]], Next: [[Setting Up the ConvoSync Plugin]]</td></tr></table>
