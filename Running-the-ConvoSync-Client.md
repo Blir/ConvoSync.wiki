@@ -10,3 +10,5 @@ where
 * **Port** is the port which the ConvoSync server listens on.
 * **Name** is the Minecraft username the client will be representing.
 * **Password** is the password defined by the user when registering using the “csregister” command.
+
+<table width="100%"><tr><td>Previous: [[Setting Up the ConvoSync Plugin]], Next: [[ConvoSync Plugin Commands]]</td></tr></table>
