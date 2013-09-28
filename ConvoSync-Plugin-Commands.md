@@ -67,4 +67,10 @@
 </tr>
 </table>
 
+### Notes
+
+* You cannot change the password via command. It must be set in the config.yml file, meaning you must restart the server to change the password.
+* On cross-server commands: Be aware when enabling this feature that the plugin has to assume that senders of cross-server commands are OP, meaning a player with the permission to use this command on another server can execute any command on your server.
+* The permissions for /togglecs and /csregister default to true.
+
 <table width="100%"><tr><td>Previous: [[Running the ConvoSync Client]], Next: [[ConvoSync Server Commands]]</td></tr></table>
