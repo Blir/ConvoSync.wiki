@@ -30,3 +30,5 @@ If you still have trouble, check out this section: [Setting Up the ConvoSync Plu
 If you still have trouble, check out these sections:
 * [Running the ConvoSync Client](https://github.com/Blir/ConvoSync/wiki/Running-the-ConvoSync-Client)
 * [Appendix II - Opening the Client without Scripts](https://github.com/Blir/ConvoSync/wiki/Appendix-II---Opening-the-Client-without-Scripts)
+
+<table width="100%"><tr><td>Previous: [[Quick Start Guide]], Next: [[Setting Up the ConvoSync Server]]</td></tr></table>
