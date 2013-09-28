@@ -31,3 +31,5 @@ java -jar "ConvoSyncBundle.jar" IP:127.0.0.1 Port:25000 Name:MyMCUsername Passwo
 
 ### Note
 * The ConvoSync server cannot be run with a graphical interface at this time.
+
+<table width="100%"><tr><td>Previous: [[ConvoSync Server Commands]], Next: [[Appendix II - Opening the Client without Scripts]]</td></tr></table>
