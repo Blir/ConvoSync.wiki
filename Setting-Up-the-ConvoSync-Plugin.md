@@ -46,3 +46,5 @@ Except with the name of your server in place of “Blir's Server”, of course.
 
 ### Note
 * Make sure to always use a plugin and server of the same version. Different versions may not be compatible.
+
+<table width="100%"><tr><td>Previous: [[Setting Up the ConvoSync Server]], Next: [[Running the ConvoSync Client]]</td></tr></table>
