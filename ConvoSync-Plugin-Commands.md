@@ -17,7 +17,7 @@
 </tr>
 <tr>
     <td>/convosync setmaxplayers <max player number></td>
-    <td></td>
+    <td>convosync.convosync</td>
     <td>Sets the maximum player count at which this Minecraft server sync's chat. Users which connect to the server after the maximum player count has been reached will not be publicly transmitted across the server or client; private messages and server commands will still work.</td>
 </tr>
 <tr>
