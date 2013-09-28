@@ -22,47 +22,47 @@
 </tr>
 <tr>
     <td>/convosync reconnect</td>
-    <td></td>
+    <td>convosync.convosync</td>
     <td>Disconnects (if connected) from the ConvoSync server then connects again.</td>
 </tr>
 <tr>
     <td>/convosync disconnect</td>
-    <td></td>
+    <td>convosync.convosync</td>
     <td>Disconnects from the ConvoSync server.</td>
 </tr>
 <tr>
     <td>/convosync status</td>
-    <td></td>
+    <td>convosync.convosync</td>
     <td>Displays the connection status of ConvoSync.</td>
 </tr>
 <tr>
     <td>/csay <message></td>
-    <td></td>
+    <td>convosync.csay</td>
     <td>Similar to /say, but cross-server.</td>
 </tr>
 <tr>
     <td>/ctell <recipient> <message></td>
-    <td></td>
+    <td>convosync.ctell</td>
     <td>Just like /tell, but cross-server.</td>
 </tr>
 <tr>
     <td>/ccmd <target server> <command> [args]</td>
-    <td></td>
+    <td>convosync.ccmd</td>
     <td>Similar to regular commands, but cross-server. If the target server name has spaces, include quotes around the name.</td>
 </tr>
 <tr>
     <td>/togglecs</td>
-    <td></td>
+    <td>convosync.togglecs</td>
     <td>Toggles cross-server chat for whoever executes it. This does not affect cross-server commands and private messages.</td>
 </tr>
 <tr>
     <td>/csregister</td>
-    <td></td>
+    <td>convosync.csregister</td>
     <td>Registers the current user to use the ConvoSync client and generates a temporary password.</td>
 </tr>
 <tr>
     <td>/convosync users</td>
-    <td></td>
+    <td>convosync.convosync</td>
     <td>Displays current players connected via the ConvoSync server and the respective server name.</td>
 </tr>
 </table>
