@@ -6,17 +6,17 @@
     <th>Description</td>
 </tr>
 <tr>
-    <td>/convosync setip <ip></td>
+    <td>/convosync setip &lt;ip&gt;</td>
     <td>convosync.convosync</td>
     <td>Sets the IP or hostname of the ConvoSync server for the ConvoSync plugin to connect to.</td>
 </tr>
 <tr>
-    <td>/convosync setport <port></td>
+    <td>/convosync setport &lt;port&gt;</td>
     <td>convosync.convosync</td>
     <td>Sets the port of the ConvoSync server for the ConvoSync plugin to connect to.</td>
 </tr>
 <tr>
-    <td>/convosync setmaxplayers <max player number></td>
+    <td>/convosync setmaxplayers &lt;max player number&gt;</td>
     <td>convosync.convosync</td>
     <td>Sets the maximum player count at which this Minecraft server sync's chat. Users which connect to the server after the maximum player count has been reached will not be publicly transmitted across the server or client; private messages and server commands will still work.</td>
 </tr>
