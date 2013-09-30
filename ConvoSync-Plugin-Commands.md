@@ -65,6 +65,11 @@
     <td>convosync.convosync</td>
     <td>Displays current players connected via the ConvoSync server and the respective server name.</td>
 </tr>
+<tr>
+    <td>/ctellr</td>
+    <td>convosync.ctellr</td>
+    <td>Reply to the last private message you received with "ctell".</td>
+</tr>
 </table>
 
 ### Notes
