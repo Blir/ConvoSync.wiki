@@ -45,7 +45,7 @@
     <td>OPs the specified ConvoSync client user. This allows them to send cross-server commands from the ConvoSync client.</td>
 </tr>
 <tr>
-    <td>/users <unregister> <name></td>
+    <td>/users &lt;unregister&gt; &lt;name&gt;</td>
     <td>Unregisters the specified ConvoSync client user. They will have to re-register to use the ConvoSync client.</td>
 </tr>
 <tr>
