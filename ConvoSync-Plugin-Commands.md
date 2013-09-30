@@ -36,6 +36,11 @@
     <td>Displays the connection status of ConvoSync.</td>
 </tr>
 <tr>
+    <td>/convosync users</td>
+    <td>convosync.convosync</td>
+    <td>Displays current players connected via the ConvoSync server and the respective server name.</td>
+</tr>
+<tr>
     <td>/csay <message></td>
     <td>convosync.csay</td>
     <td>Similar to /say, but cross-server.</td>
@@ -44,6 +49,11 @@
     <td>/ctell <recipient> <message></td>
     <td>convosync.ctell</td>
     <td>Just like /tell, but cross-server.</td>
+</tr>
+<tr>
+    <td>/ctellr</td>
+    <td>convosync.ctell</td>
+    <td>Reply to the last private message you received with "ctell".</td>
 </tr>
 <tr>
     <td>/ccmd <target server> <command> [args]</td>
@@ -59,16 +69,6 @@
     <td>/csregister</td>
     <td>convosync.csregister</td>
     <td>Registers the current user to use the ConvoSync client and generates a temporary password.</td>
-</tr>
-<tr>
-    <td>/convosync users</td>
-    <td>convosync.convosync</td>
-    <td>Displays current players connected via the ConvoSync server and the respective server name.</td>
-</tr>
-<tr>
-    <td>/ctellr</td>
-    <td>convosync.ctell</td>
-    <td>Reply to the last private message you received with "ctell".</td>
 </tr>
 </table>
 
