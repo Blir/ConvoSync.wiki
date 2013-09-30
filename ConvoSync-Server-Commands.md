@@ -64,6 +64,10 @@
     <td>/version</td>
     <td>Prints the current version.</td>
 </tr>
+<tr>
+    <td>/config</td>
+    <td>Generates the configuration files for the port, plugin password, and name.</td>
+</tr>
 </table>
 
 ### Note
