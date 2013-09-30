@@ -47,12 +47,12 @@
 </tr>
 <tr>
     <td>/ctell <recipient> <message></td>
-    <td>convosync.ctell</td>
+    <td>Enabled by default</td>
     <td>Just like /tell, but cross-server.</td>
 </tr>
 <tr>
     <td>/ctellr</td>
-    <td>convosync.ctell</td>
+    <td>Enabled by default</td>
     <td>Reply to the last private message you received with "ctell".</td>
 </tr>
 <tr>
