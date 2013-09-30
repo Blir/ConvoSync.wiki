@@ -29,7 +29,7 @@
     <td>Configures whether the server name is used as a prefix in chat.</td>
 </tr>
 <tr>
-    <td>/kick <port></td>
+    <td>/kick &lt;port&gt;</td>
     <td>Closes the connection on the specified port (details below).</td>
 </tr>
 <tr>
@@ -37,11 +37,11 @@
     <td>Lists all connected clients.</td>
 </tr>
 <tr>
-    <td>/users <list></td>
+    <td>/users &lt;list&gt;</td>
     <td>Lists all known online Minecraft users and all registered ConvoSync client users.</td>
 </tr>
 <tr>
-    <td>/users <op> <name></td>
+    <td>/users &lt;op&gt; &lt;name&gt;</td>
     <td>OPs the specified ConvoSync client user. This allows them to send cross-server commands from the ConvoSync client.</td>
 </tr>
 <tr>
