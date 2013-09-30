@@ -41,12 +41,12 @@
     <td>Displays current players connected via the ConvoSync server and the respective server name.</td>
 </tr>
 <tr>
-    <td>/csay <message></td>
+    <td>/csay &lt;message&gt;</td>
     <td>convosync.csay</td>
     <td>Similar to /say, but cross-server.</td>
 </tr>
 <tr>
-    <td>/ctell <recipient> <message></td>
+    <td>/ctell &lt;recipient&gt; &lt;message&gt;</td>
     <td>convosync.ctell</td>
     <td>Just like /tell, but cross-server.</td>
 </tr>
@@ -56,7 +56,7 @@
     <td>Reply to the last private message you received with "ctell".</td>
 </tr>
 <tr>
-    <td>/ccmd <target server> <command> [args]</td>
+    <td>/ccmd &lt;target server&gt; &lt;command&gt; [args]</td>
     <td>convosync.ccmd</td>
     <td>Similar to regular commands, but cross-server. If the target server name has spaces, include quotes around the name.</td>
 </tr>
