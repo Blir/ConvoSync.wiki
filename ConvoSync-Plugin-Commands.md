@@ -67,7 +67,7 @@
 </tr>
 <tr>
     <td>/ctellr</td>
-    <td>convosync.ctellr</td>
+    <td>convosync.ctell</td>
     <td>Reply to the last private message you received with "ctell".</td>
 </tr>
 </table>
