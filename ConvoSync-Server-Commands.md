@@ -41,7 +41,7 @@
     <td>Lists all known online Minecraft users and all registered ConvoSync client users.</td>
 </tr>
 <tr>
-    <td>/users &lt;op&gt; &lt;name&gt;</td>
+    <td>/users op &lt;name&gt;</td>
     <td>OPs the specified ConvoSync client user. This allows them to send cross-server commands from the ConvoSync client.</td>
 </tr>
 <tr>
