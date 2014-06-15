@@ -37,7 +37,7 @@
     <td>Lists all connected clients.</td>
 </tr>
 <tr>
-    <td>/users &lt;list&gt;</td>
+    <td>/users list</td>
     <td>Lists all known online Minecraft users and all registered ConvoSync client users.</td>
 </tr>
 <tr>
