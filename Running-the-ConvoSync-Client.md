@@ -11,7 +11,7 @@ where
 * **Name** is the Minecraft username the client will be representing.
 * **Password** is the password defined by the user when registering using the `csregister` command.
 
-You may also run the ConvoSync client simply by running the jar file with Java.
+You may also run the ConvoSync client simply by running the jar file with Java. See [Appendix II - Opening the Client without Scripts](https://github.com/Blir/ConvoSync/wiki/Appendix-II---Opening-the-Client-without-Scripts) for more details.
 
 ### Logging on as Super User
 
