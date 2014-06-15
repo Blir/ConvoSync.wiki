@@ -1,7 +1,7 @@
 This section should be completed first. It is recommended to start the server using a shell or batch script. The following is a sample command to start the ConvoSync server:
 
 ```shell
-java -jar "ConvoSyncBundle.jar" Port:25000 Name:Blir PluginPassword:asdf server
+java -jar "ConvoSyncBundle.jar" Port:25000 Name:Blir PluginPassword:asdf SuperPassword:epicpotato server
 ```
 
 where
@@ -9,6 +9,7 @@ where
 * **Port** is the port which the ConvoSync server listens on.
 * **Name** is an optional title of the ConvoSync server which will appear in chat if the server sends a message. If the parameter is omitted, the default server name “ConvoSyncServer” will be used instead.
 * **PluginPassword** is the password required in the ConvoSync plugin configuration files to connect to the ConvoSync server.
+* **SuperPassword** is the password the Super User uses to log in to the ConvoSync client.
 
 Required parameters will be prompted for if not specified on the command line, otherwise, the server should start quietly without further input.
 
