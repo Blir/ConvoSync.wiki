@@ -13,7 +13,7 @@ where
 
 Required parameters will be prompted for if not specified on the command line, otherwise, the server should start quietly without further input.
 
-After the ConvoSync server has been run a first time, it can be optionally configured more by editing the “CS-Server.properties” file found in the same directory as the server jar. The following is a sample server properties configuration:
+After the ConvoSync server has been run a first time, it can be optionally configured more by editing the “config.properties” file found in the same directory as the server jar. The following is a sample server properties configuration:
 
 ```shell
 use-prefixes=true
