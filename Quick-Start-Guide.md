@@ -3,7 +3,7 @@
 2. Enter the following and press enter
 
     ```
-java -jar "ConvoSyncBundle.jar" Port:25000 PluginPassword:asdf server
+java -jar "ConvoSyncBundle.jar" Port:25000 PluginPassword:asdf SuperPassword:epicpotato server
     ```
 
 If you still have trouble, check out this section: [Setting Up the ConvoSync Server](https://github.com/Blir/ConvoSync/wiki/Setting-Up-the-ConvoSync-Server)
