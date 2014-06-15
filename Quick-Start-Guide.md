@@ -18,6 +18,7 @@ If you still have trouble, check out this section: [Setting Up the ConvoSync Ser
     * Change the password from `X` to `asdf`
     * Save the file and start up the Minecraft server again
 Repeat steps 1-3 for each server you wish to connect together
+
 If you still have trouble, check out this section: [Setting Up the ConvoSync Plugin](https://github.com/Blir/ConvoSync/wiki/Setting-Up-the-ConvoSync-Plugin)
 
 # Try Out the ConvoSync Client
