@@ -5,8 +5,8 @@
     <th>Description</td>
 </tr>
 <tr>
-    <td>/exit [force]</td>
-    <td>Closes the server socket and exits the program. If you include the force argument, it will force the server to close. Use this if the server has trouble closing on its own.</td>
+    <td>/exit</td>
+    <td>Closes the server socket and exits the program.</td>
 </tr>
 <tr>
     <td>/stop [force]</td>
