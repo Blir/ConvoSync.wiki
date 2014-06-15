@@ -20,6 +20,7 @@ use-prefixes=true
 chat-color=3
 port: 25000
 plugin-password: asdf
+super-password: epicpotato
 ```
 
 where
@@ -28,5 +29,5 @@ where
 * **chat-color** is an option which determines the color in chat that the server name prefixes and ConvoSync client users' names are. For color codes, reference http://www.minecraftwiki.net/wiki/Formatting_codes.
 * **port** is the port which the ConvoSync server listens on.
 * **plugin-password** is the password the ConvoSync server requires for the ConvoSync plugin to connect.
-
+* **super-password** is the password is the password the Super User uses to log in to the ConvoSync client.
 <table width="100%"><tr><td>Previous: [[Quick Start Guide]], Next: [[Setting Up the ConvoSync Plugin]]</td></tr></table>
