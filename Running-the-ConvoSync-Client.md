@@ -15,7 +15,7 @@ You may also run the ConvoSync client simply by running the jar file with Java. 
 
 ### Logging on as Super User
 
-To log into the ConvoSync client as the Super User, log in to the client with the username `~` and the SuperPassword defined in the server command line option or config.properties.
+To log into the ConvoSync client as the Super User, log in to the client with the username `~` and the SuperPassword as defined in config.properties or the server command line parameter.
 
 The Super User has the same privileges as a normal opped user, however the Super User can be convenient to use since it does not require the user to previously register using `csregister`.
 
