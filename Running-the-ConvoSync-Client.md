@@ -1,4 +1,4 @@
-The ConvoSync client is designed for users who wish to communicate with the ConvoSync server without loading up Minecraft. It is recommended to start the client using the ConvoSync client launcher available here:
+The ConvoSync client is designed for users who wish to communicate with the ConvoSync server without loading up Minecraft. It is recommended to start the client using the ConvoSync client launcher and updater available here:
 
 https://github.com/Talkarcabbage/ConvoSync-Launcher/releases
 
