@@ -1,4 +1,4 @@
-The ConvoSync client is designed for users who wish to communicate with the ConvoSync server without loading up Minecraft. It is recommended to start the client using a shell or batch script. The following is a sample command to start the ConvoSync server:
+The ConvoSync client is designed for users who wish to communicate with the ConvoSync server without loading up Minecraft. It is recommended to start the client using a shell or batch script. The following is a sample command to start the ConvoSync client:
 
 ```
 java -jar "ConvoSyncBundle.jar" IP:127.0.0.1 Port:25000 Name:MyMCUsername Password:asdf
