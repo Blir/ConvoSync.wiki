@@ -12,5 +12,4 @@
 # Other Links
 * [Dev Bukkit Main Page](http://dev.bukkit.org/bukkit-plugins/convosync/)
 * [GitHub Source](https://github.com/Blir/ConvoSync)
-* [Build Server for Bleeding Edge Builds](http://minepop.servegame.com:8080/job/ConvoSync Dev Build/)
 * [Issue Tracker](https://github.com/Blir/ConvoSync/issues?state=open)
